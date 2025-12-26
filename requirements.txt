@@ -1,0 +1,35 @@
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# LangChain ecosystem
+langchain>=0.1.0
+langchain-community>=0.0.12
+langchain-huggingface>=0.0.1
+
+# Embeddings
+sentence-transformers>=2.3.1
+huggingface-hub>=0.23.0
+
+# Vector store
+chromadb>=0.4.22
+
+# BM25 search
+whoosh>=2.7.4
+
+# Document loaders
+pypdf>=3.17.4
+beautifulsoup4>=4.12.3
+requests>=2.31.0
+
+# Ollama integration
+ollama>=0.1.6
+
+# Utilities
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+aiofiles>=23.2.1
+tqdm>=4.66.1
+
